@@ -1,0 +1,71 @@
+<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="167951" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Taxi Planner" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="An info view for taxis: depots colored by how much of their fleet is out, stands by how long people wait. See which stand-only depots sit idle and where people wait for a taxi that never comes." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<LongDescription>
+The game shows you where your taxis drive, but not whether they're in the right places. Taxi Planner adds a map view that answers that at a glance.
+
+## The Taxi Planner view
+- **Taxi depots** colored by how much of their fleet is out, from pale (most taxis parked) to strong (the whole fleet out): blue for depots with a call centre, mint to turquoise for stand-only depots.
+- **Depots with a call centre** and **stand-only depots** on separate legend rows: untick one to look at the other on its own. Only depots with a working Dispatch Center answer phone calls, so a stand-only depot that stays pale has more taxis than its stands need.
+- **Taxi stands** get a halo on the ground, colored by how long people wait there on average (the game's own number), from yellow (short) to red (an hour or more). The more people waiting, the bigger the halo, so busy stands stand out even zoomed out. The game's own orange stand markers (a legend row) make the tiny stand signs easy to find and point at.
+- **Phone calls:** a column for each person phoning for a taxi: orange just after the call, green once a taxi is coming, red if there's still no taxi after 10 in-game minutes, growing taller the longer they wait. Earlier calls leave fading marks, a green dot if served and a red cross if they gave up, so places where people phone a lot build up into clusters.
+- People only phone where a depot with a working call centre is in reach (the game doesn't offer them the option elsewhere), so no dots doesn't always mean no demand: a new call-centre depot can bring calls to light.
+- **Suggested stand spots** (optional, a legend row): where calls pile up with no stand nearby, a dashed white ring marks a spot for a taxi stand, with a dashed line to the nearest stand.
+- **Taxis on the road** painted yellow, and taxis from stand-only depots turquoise, so you can follow them through the traffic.
+- **City numbers** in the view's panel: phone calls answered and given up, waits, stands and depots.
+- **Stand and depot lists** below the legend, worst first: stands falling behind, depots with no taxi free. Click one to go there.
+- **Where taxis work:** hover a depot to see dashed lines to the stands its taxis are working, or a stand to see which depots its taxis come from.
+- **Count an area:** hold Ctrl and drag a box over part of the city for its own numbers and a traffic-light verdict.
+- **Hover text:** a depot shows its taxis out and what they're doing (carrying passengers, driving to callers, at stands, returning). A stand shows the people waiting, the average wait, and the taxis at the stand or on the way.
+
+## What to do with it
+- Red stands with no taxi on the way: the depots nearby are full or too far away.
+- Pale stand-only depots: idle taxis. Add the Dispatch Center, add stands near busy spots, or move the depot.
+- Stands where taxis wait and nobody gets in: move them to where people are.
+- A dashed ring: place a stand there, and watch the red dots thin out as people walk to it instead of phoning.
+
+## Safe to use
+Read-only: it reads the game's taxi data while the view is open and changes nothing in the simulation, so it works alongside mods that change taxi rules or fares. Nothing is stored in the save; remove it at any time.
+
+The full guide is in the mod's options, on the Guide tab.
+
+Enjoy!
+This mod was created with the assistance of AI.
+	</LongDescription>
+	<!--Tag, can be set multiple times-->
+	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/taxi-planner-see-where-your-taxis-are-needed-info-view.1950397/" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.1" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+- Rebuilt for game version 1.7.0f1 (Park Adventures update). I checked the new game code: the parts this mod works with (taxi depots and stands, cims phoning for a taxi and giving up, taxis on the road, the info view colors) didn't change.
+- Fixed: the key conflict dialog showed garbled text instead of "Taxi Planner".
+- Fixed: Taxi Planner and Vehicle Fuel no longer swap places in their shared info view menu row.
+	</ChangeLog>
+	<!--External link, can be set multiple times-->
+	<ExternalLink Type="kofi" Url="https://ko-fi.com/martin44448888" />
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="Properties/Screenshots/01-city-overview.jpg" />
+	<Screenshot Value="Properties/Screenshots/02-hover-a-call.jpg" />
+	<Screenshot Value="Properties/Screenshots/03-depot-lines-and-stand-markers.jpg" />
+	<Screenshot Value="Properties/Screenshots/04-ctrl-drag-area-count.jpg" />
+	<Screenshot Value="Properties/Screenshots/05-calls-and-give-ups.jpg" />
+	<Screenshot Value="Properties/Screenshots/06-panel-city-numbers.jpg" />
+	<!--Supported values Public, Private, Unlisted-->
+	<AccessLevel Value="Public" />
+</Publish>
